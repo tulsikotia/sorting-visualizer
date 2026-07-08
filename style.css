@@ -1,0 +1,41 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: #e3e9e9;
+    margin:5px;
+}
+
+h1 {
+    margin-bottom: 50px;
+    color: #261469;
+}
+
+button {
+    background-color: #bb0acf;
+    color: rgb(17, 203, 190);
+    padding: 10px 20px;
+    font-size: 30px;
+    border-radius: 6px;
+}
+
+/* Chart block container */
+#chart {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 15px;
+   margin-top: 100px;
+}
+
+/* Individual data graph bars */
+.bar {
+    width: 80px;
+    background: linear-gradient(180deg, #4facfe 0%, #00f2fe 100%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-weight: bold;
+    color: #000;
+    transition: height 0.5s ease;
+}
+
